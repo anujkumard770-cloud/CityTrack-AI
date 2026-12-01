@@ -1,4 +1,4 @@
-# CityTrack AI
+<!-- # CityTrack AI
 ### City-Wide AI Engine for Multi-Camera ANPR Trajectory Tracking and Urban Traffic Analytics
 **Smart India Hackathon (SIH26127) | Proposed by Bharat Electronics Limited (BEL)**
 
@@ -166,4 +166,4 @@ pytest tests/ -v
 - [x] Interactive OpenStreetMap/Leaflet dashboard (zero API key dependency)
 - [x] One-click Demo Mode with synthetic seed data
 - [x] Background asynchronous job processing with progress tracking
-- [x] Unit and integration test suite with Windows execution scripts
+- [x] Unit and integration test suite with Windows execution scripts -->
